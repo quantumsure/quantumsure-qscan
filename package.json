@@ -1,0 +1,11 @@
+{
+  "name": "quantumsure-qscan",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "qscan": "./bin/cli.js"
+  },
+  "dependencies": {
+    "fast-glob": "^3.3.3"
+  }
+}
